@@ -8,7 +8,7 @@ public class ChatApplication {
     static class User {
         String username;
         String password;
-        
+        String cellNumber;
         User(String username, String password, String cellphoneNumber){
             this.username=username;
             this.password=password;
