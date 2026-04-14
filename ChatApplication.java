@@ -109,6 +109,15 @@ public static void main(String[] args) {
     
     sc.close();
 }
+
+ //Oracle (n.d.) Class String (Java SE 8). Oracle Documentation. Available at: https://docs.oracle.com/javase/8/docs/api/java/lang/String.html * Cellphone Number Validation (String API methods)*
+
+//Bloch, J. (2008) Effective Java. 2nd edn. Addison-Wesley. *Username Validation*
+
+//Gosling J.Class Object (Java SE 8). Oracle Documentation. Available at: https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html *Login Verification*
+
+//Spenser H. lass Pattern (Java SE 8). Oracle Documentation. Available at: https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html *Password Validation*
+
 }
     
     
